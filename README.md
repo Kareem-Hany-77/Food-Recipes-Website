@@ -19,20 +19,29 @@ A home-cooking recipe website built with plain HTML, CSS and a little JavaScript
 ## Project structure
 
 ```
-index.html            Home page
-recipes.html          All recipes, with search and filters
-main.html             Main dishes
-snacks.html           Snacks
-dessert.html          Desserts
-drinks.html           Drinks
-advices.html          Cooking advice
-vid.html              Videos
-<recipe>.html         One page per recipe (koshari.html, tacos.html, ...)
-style.css             All styles
-app.js                Checklists, progress, search, cook mode
-img/                  Optimized photos (WebP)
-favicon.svg           Site icon
-sitemap.xml, robots.txt
+index.html                  Home page (the only page at the top level)
+README.md
+favicon.svg
+sitemap.xml
+robots.txt
+pages/                      The main screens
+  recipes.html              All recipes, with search and filters
+  advice.html               Cooking advice
+  videos.html               Videos
+  courses/                  One listing page per course
+    main-dishes.html
+    snacks.html
+    desserts.html
+    drinks.html
+recipes/                    One page per recipe, grouped by course
+  main-dishes/              koshari.html, tacos.html, ...
+  snacks/
+  desserts/
+  drinks/
+assets/
+  css/style.css             All styles
+  js/app.js                 Checklists, progress, search, cook mode
+  img/                      Optimized photos (WebP)
 ```
 
 ## Run locally
